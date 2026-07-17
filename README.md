@@ -22,6 +22,12 @@ Please note that this SDK has been re-implemented from scratch and is still in a
 npm install @metaplex-foundation/js @solana/web3.js
 ```
 
+
+
+
+
+
+
 🔥 **Pro Tip**: Check out our examples and starter kits on the ["JS Examples" repository](https://github.com/metaplex-foundation/js-examples).
 
 ## Setup
